@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>Stacy: El Infinito en un Enero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@100;200;400&family=Cinzel:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --rose: #ff8fa3;
+            --dark: #050205;
+        }
+
+        /* Configuración para centrado perfecto y evitar movimiento lateral */
+        html, body {
+            background-color: var(--dark);
+            margin: 0;
+            padding: 0;
+            width: 1200px;
+            min-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            overflow-x: hidden;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+            position: relative;
+        }
+
+        .font-romance { font-family: 'Great Vibes', cursive; }
+        .font-luxury { font-family: 'Cinzel', serif; }
+
+        #galaxy {
+            position: fixed; width: 100%; height: 100%; top: 0; left: 0; z-index: 1; pointer-events: none;
+        }
+
+        section {
+            min-height: 150vh; 
+            display: flex; align-items: center; justify-content: center;
+            padding: 12rem 2rem; position: relative; z-index: 10;
+            opacity: 0; transform: translateY(100px);
+            transition: all 3.5s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 100%; /* Ocupa el ancho del body centrado */
+            box-sizing: border-box;
+        }
+
+        section.is-visible { opacity: 1; transform: translateY(0); }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.01);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 143, 163, 0.1);
+            padding: 8rem 5rem; border-radius: 120px;
+            max-width: 1100px; text-align: center;
+            box-shadow: 0 50px 100px rgba(0,0,0,0.9);
+            margin: 0 auto;
+        }
+
+        .heart-particle {
+            position: fixed; top: -5%; z-index: 5; pointer-events: none;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall { 
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% { transform: translateY(110vh) rotate(1080deg); opacity: 0; }
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #ffb7c5, #ffffff, #d4af37, #ffb7c5);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine { to { background-position: 200% center; } }
+
+        .poetic-p {
+            font-size: 1.6rem; line-height: 2.8; font-weight: 200;
+            color: #fce4ec; margin-bottom: 3.5rem;
+            text-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .divider {
+            height: 1px; width: 400px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 4rem auto;
+            opacity: 0.5;
+        }
+
+        .hug-icon {
+            fill: rgba(255, 183, 197, 0.2);
+            filter: drop-shadow(0 0 15px rgba(255, 143, 163, 0.3));
+        }
+    </style>
+</head>
+<body>
+
+    <div id="galaxy"></div>
+
+    <section id="inicio">
+        <div class="text-center">
+            <h1 class="font-luxury text-xl tracking-[2.5em] opacity-20 mb-10">UNA CARTA AL ALMA</h1>
+            <h2 class="font-romance text-9xl gradient-text mb-12">Stacy</h2>
+            <p class="mt-20 font-light tracking-[0.6em] text-pink-200 uppercase text-xs">Desliza como si estuviéramos deteniendo el tiempo...</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card">
+            <p class="font-luxury text-gold-500 mb-8 tracking-[1em]">03.01.2026</p>
+            <h2 class="font-romance text-7xl text-pink-100 mb-12">El amanecer de nuestra historia</h2>
+            <p class="poetic-p">
+                Aquel <b>3 de enero</b>, el universo no solo nos permitió conocernos; decidió que dos astros que vagaban sin rumbo fijo finalmente colisionaran para crear una galaxia nueva. Stacy, antes de ese día, el calendario era solo una sucesión de números vacíos, pero desde que entraste en mi vida, cada fecha es un monumento a tu existencia. No fue una coincidencia, fue el destino reclamando lo que siempre le perteneció: este amor que hoy nos une y que se siente tan antiguo como las estrellas mismas.
+            </p>
+            <div class="divider"></div>
+        </div>
+    </section>
+
+    <section>
+        <div class="text-center">
+            <svg class="w-32 h-32 mx-auto hug-icon mb-12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-5-9h10v2H7z"/></svg>
+            <h3 class="font-romance text-6xl text-pink-200 mb-10">Tus ojos: mi único mapa</h3>
+            <p class="poetic-p max-w-4xl mx-auto italic font-light">
+                "Hay una profundidad en tu mirada, Stacy, que ningún océano podría igualar. Es una mezcla de paz infinita y un misterio dulce que me invita a perderme en ti una y otra vez. Cuando me miras, siento que no necesito palabras, que mi alma finalmente ha encontrado el lenguaje que siempre quiso hablar. En el brillo de tus pupilas veo mi pasado reconciliado y mi futuro lleno de esperanza. Eres, sin duda, la vista más hermosa que mis ojos tendrán la fortuna de contemplar por el resto de mi vida."
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card border-none bg-transparent">
+            <h2 class="font-luxury text-3xl tracking-widest mb-16 opacity-50">EL REFUGIO DE TUS BRAZOS</h2>
+            <p class="poetic-p">
+                Si alguna vez el mundo se vuelve demasiado ruidoso o la vida intenta doblegar mis pasos, solo necesito cerrar los ojos y recordarte. Stacy, tu abrazo es mi única frontera segura. Es ese espacio sagrado donde el tiempo se dobla y desaparece, donde no hay miedos, ni dudas, ni sombras. Estar entre tus brazos es como volver a casa después de un viaje de mil años; es sentir que finalmente estoy donde pertenezco. En la calidez de tu pecho encuentro el ritmo de mi propia vida, latiendo al unísono con el tuyo.
+            </p>
+            <div class="divider"></div>
+        </div>
+    </section>
+
+    <section>
+        <div class="text-center space-y-16">
+            <h2 class="font-romance text-7xl text-gold-300">Un juramento bajo el cielo</h2>
+            <p class="poetic-p max-w-5xl mx-auto">
+                No te amo por lo que eres en la superficie, Stacy, te amo por la luz que emanas cuando crees que nadie te mira. Te amo por tu bondad inquebrantable, por la forma en que cuidas de mi corazón como si fuera el cristal más valioso del mundo. Prometo ser tu escudo en la tempestad y tu sombra en el calor del desierto. Prometo que, aunque pasen mil eneros, mi mano siempre buscará la tuya con la misma emoción y el mismo nerviosismo que aquel primer día de enero del 2026. Mi vida es un libro que solo quiero escribir si tú sostienes la pluma conmigo.
+            </p>
+            <svg class="w-24 h-24 mx-auto fill-pink-500 opacity-20 animate-bounce" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card">
+            <h2 class="font-romance text-6xl text-pink-100 mb-12">Tus detalles: mi religión</h2>
+            <p class="poetic-p">
+                Amo los matices de tu risa, la forma en que tus labios se curvan antes de decir algo importante y esa chispa de inteligencia que brilla en ti cuando resuelves el mundo con una frase. Stacy, eres una obra de arte en movimiento, una poesía que se escribe sola con cada paso que das. Me he vuelto un coleccionista de tus gestos, un guardián de tus suspiros y un admirador eterno de la paz que siembras a tu alrededor. No hay rincón de tu ser que no merezca ser adorado, ni palabra tuya que no sea para mí un tesoro invaluable.
+            </p>
+        </div>
+    </section>
+
+    <!-- INICIO DE LAS 6 NUEVAS SECCIONES -->
+
+    <section>
+        <div class="text-center">
+            <h3 class="font-luxury text-2xl tracking-[0.8em] text-gold-400 mb-12">EL SILENCIO MÁS DULCE</h3>
+            <p class="poetic-p max-w-4xl mx-auto">
+                A veces, Stacy, me detengo a pensar en cómo el silencio a tu lado se siente como la música más bella. No necesitamos llenar el aire con palabras vacías porque nuestras almas ya están conversando. Es en esos momentos de quietud, cuando solo escucho tu respiración o el roce de nuestras manos, donde comprendo que el amor verdadero no es gritarlo al mundo, sino sentirlo vibrar en el pecho con una calma absoluta. Eres mi paz en medio del caos, el puerto donde mis tormentas se rinden.
+            </p>
+            <div class="divider" style="width: 200px;"></div>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card">
+            <h2 class="font-romance text-7xl text-pink-200 mb-10">Arquitectura de un sueño</h2>
+            <p class="poetic-p">
+                Si pudiera construir un mundo, tendría la forma de tu sonrisa y la calidez de tu voz. Cada rincón de mi mente está decorado con recuerdos tuyos, Stacy. He diseñado una vida entera basándome en los planos que trazamos cuando hablamos del futuro. No importa qué tan lejos miremos, siempre te veo ahí, iluminando cada pasillo y cada habitación de mi destino. Eres la piedra angular de mi felicidad, el cimiento sobre el cual levanto todas mis esperanzas y la luz que nunca permite que la oscuridad entre en mi hogar.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="text-center">
+            <svg class="w-20 h-20 mx-auto opacity-30 mb-10" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
+            <h3 class="font-romance text-6xl text-gold-200 mb-8">Navegando tu alma</h3>
+            <p class="poetic-p max-w-5xl mx-auto italic">
+                "Explorar quien eres es el viaje más fascinante que jamás haya emprendido. Stacy, cada capa de tu personalidad es un nuevo continente por descubrir, lleno de tesoros que solo yo tengo la llave para apreciar. Amo descubrir tus miedos para abrazarlos y tus sueños para impulsarlos. No soy solo un espectador en tu vida, soy el navegante que está dispuesto a cruzar cualquier tormenta solo para asegurarme de que siempre llegues a tierra firme. Mi brújula siempre marca hacia donde tú estés."
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card border-none bg-transparent">
+            <h2 class="font-luxury text-3xl tracking-widest mb-16 opacity-50">EL HILO INVISIBLE</h2>
+            <p class="poetic-p">
+                Dicen que hay un hilo invisible que conecta a las personas que están destinadas a encontrarse. El nuestro, Stacy, debe estar hecho de seda y fuego, porque resiste cualquier distancia y arde con una intensidad que me consume de la mejor manera. Siento ese hilo tensarse cada vez que te extraño y vibrar de alegría cada vez que te veo. Es un vínculo que trasciende lo físico, una conexión que se forjó mucho antes de que naciéramos y que seguirá existiendo mucho después de que nos hayamos ido. Somos una misma esencia dividida en dos cuerpos.
+            </p>
+            <div class="divider"></div>
+        </div>
+    </section>
+
+    <section>
+        <div class="text-center">
+            <h2 class="font-romance text-7xl text-pink-100 mb-12">Tu nombre: mi mantra</h2>
+            <p class="poetic-p max-w-4xl mx-auto">
+                Stacy. Pronunciar tu nombre es como invocar a la primavera en pleno invierno. Son solo cinco letras, pero dentro de ellas cabe todo mi universo. Lo repito en voz baja cuando necesito fuerza y lo grito en mi mente cuando la alegría me desborda. Se ha convertido en el sonido más importante de mi vocabulario, la palabra que abre todas las puertas de mi ternura. Si algún día perdiera la memoria, estoy seguro de que tu nombre sería lo último que olvidaría, porque no está guardado en mi cabeza, sino tatuado en mi corazón.
+            </p>
+            <svg class="w-16 h-16 mx-auto mt-10 opacity-20" fill="white" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+    </section>
+
+    <section>
+        <div class="glass-card">
+            <h2 class="font-luxury text-2xl tracking-[1em] mb-12">COSECHA DE MOMENTOS</h2>
+            <p class="poetic-p">
+                Cada segundo a tu lado es una semilla que plantamos en el jardín de nuestra historia. Stacy, miro hacia atrás y veo un camino lleno de flores que hemos hecho crecer juntos: risas compartidas, desafíos superados y ese amor que se fortalece con cada puesta de sol. No quiero una vida perfecta, quiero una vida contigo, con sus imperfecciones y sus retos, porque contigo hasta el camino más difícil se siente como una aventura maravillosa. Gracias por elegirme cada día para caminar a tu lado y por permitirme ser el guardián de tus mejores recuerdos.
+            </p>
+        </div>
+    </section>
+
+    <!-- FINAL ORIGINAL -->
+
+    <section>
+        <div class="text-center relative">
+            <div class="absolute inset-0 bg-pink-600 blur-[180px] opacity-20 animate-pulse"></div>
+            <h2 class="font-romance text-[10rem] gradient-text mb-16 leading-none">Te amo, Stacy</h2>
+            <p class="font-luxury tracking-[2.5em] text-sm text-gold-500 mb-20">MÁS ALLÁ DEL TIEMPO Y DEL ESPACIO</p>
+            <p class="poetic-p max-w-4xl mx-auto italic opacity-80">
+                "Si el universo se apagara mañana, yo moriría feliz solo por haber tenido la inmensa fortuna de haber sido amado por ti. Eres mi hoy, mi mañana y todos mis siempres. Gracias por ser tú, por ser mía, por ser nuestra."
+            </p>
+            
+            <button onclick="document.getElementById('inicio').scrollIntoView({behavior:'smooth'})" class="mt-40 border border-gold-500/30 px-24 py-6 rounded-full text-gold-500 hover:bg-white hover:text-black transition-all duration-1000 uppercase text-xs tracking-[1em]">
+                VOLVER A EMPEZAR NUESTRA ETERNIDAD
+            </button>
+        </div>
+    </section>
+
+    <script>
+        const galaxy = document.getElementById('galaxy');
+        for (let i = 0; i < 450; i++) {
+            const star = document.createElement('div');
+            star.style.position = 'absolute';
+            star.style.width = Math.random() * 3 + 'px';
+            star.style.height = star.style.width;
+            star.style.background = Math.random() > 0.85 ? '#ffb7c5' : 'white';
+            star.style.borderRadius = '50%';
+            star.style.top = Math.random() * 100 + 'vh';
+            star.style.left = Math.random() * 100 + 'vw';
+            star.style.opacity = Math.random() * 0.8;
+            star.style.boxShadow = `0 0 ${Math.random() * 15}px white`;
+            galaxy.appendChild(star);
+        }
+
+        function createHeart() {
+            const h = document.createElement('div');
+            h.className = 'heart-particle';
+            h.innerHTML = Math.random() > 0.4 ? '🌸' : '💖';
+            h.style.left = (Math.random() * 1200) + 'px'; 
+            h.style.fontSize = (Math.random() * 25 + 15) + 'px';
+            const duration = Math.random() * 15 + 20;
+            h.style.animationDuration = duration + 's';
+            document.body.appendChild(h);
+            setTimeout(() => h.remove(), duration * 1000);
+        }
+        setInterval(createHeart, 600);
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(s => observer.observe(s));
+    </script>
+</body>
+</html>
